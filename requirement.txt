@@ -1,0 +1,4 @@
+Download the following in your terminal
+
+opencv-python
+numpy
